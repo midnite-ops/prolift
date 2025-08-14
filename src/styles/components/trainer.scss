@@ -1,0 +1,53 @@
+@import '../variables.scss';
+.trainer{
+    margin-top: 15%;
+    .trainer-info{
+        margin-bottom: 50px;
+    }
+    .pro{
+    
+        .trainer-info-div{
+            display: flex;
+            align-items: start;
+            gap: 50px;
+            margin-top: 20px;
+            .trainer-text , .trainer-image{
+                width: 50%;
+            }
+            .trainer-text{
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                div{
+                    background-color: $gray;
+                    align-self: flex-start;
+                    padding: 10px 20px;
+                    border-radius: 30px;
+                    font-family: $roboto;
+                    cursor: pointer;
+                }
+            }
+            .trainer-image{ 
+                img{
+                    width: 100%;
+                    border-radius: 15px;
+                }
+            }
+        }
+        p{
+            font-family: $roboto;
+            font-size: 1.125rem;
+            width: 90%;
+            line-height: 30px;
+        }
+        h1{
+            color: $buttons;
+            font-family: $montserrat;
+            font-size: 2.5rem;
+        }
+        h3{
+            font-family: $montserrat;
+            font-size: 1.25rem;
+        }
+    }
+}

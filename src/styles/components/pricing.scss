@@ -1,0 +1,103 @@
+@use '../variables.scss' as *;
+.pricing{
+    margin-top: 10%;
+    p, button{
+        font-family: $roboto;
+    }
+    .pricing-header{
+        margin-bottom: 80px;
+        text-align: center;
+        p{
+            font-family: $roboto;
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: $buttons;
+        }
+        h2{
+            font-family: $montserrat;
+            font-size: 2.5rem;
+        }
+    }
+    .plans{
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        .item{
+            border-radius: 10px;
+            width: 350px;
+            height: 500px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            background-color: $gray;
+            &.red-bg{
+                background: #D32F2F;
+                background: linear-gradient(0deg,rgba(211, 47, 47, 1) 0%, rgba(211, 47, 47, 0.14) 100%);
+            }
+            .top{
+                margin-bottom: 10px;
+                h2{
+                    font-family: $montserrat;
+                }
+            }
+            .center{
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                .center-title{
+                    h3{
+                    font-family: $montserrat;
+                    }
+                    span{
+                        font-weight: 200;
+                        font-size: 1rem;
+                    }
+                    p{
+                        font-size: 1rem;
+                        font-weight: 200;
+                    }
+                }
+                .center-list{
+                    h5{
+                        @extend h3;
+                        font-weight: 200;
+                        font-size: 1.125rem;
+                        margin-bottom: 10px;
+                    }
+                    ul{
+                        padding: 0;
+                        list-style-type: none;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 10px;
+                        li{
+                            display: flex;
+                            align-items: start;
+                            gap: 10px;
+                            img{
+                                width: 20px;
+                                filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(137deg) brightness(112%) contrast(101%);
+                            }
+                        }
+                    }
+                }
+                
+            }
+            .bottom{
+                display: flex;
+                flex: 1;
+                button{
+                    align-self: end;
+                    width: 100%;
+                    background-color: $buttons;
+                    border: none;
+                    border-radius: 10px;
+                    padding: 8px 0px;
+                    color: black;
+                    background-color: white;
+
+                }
+            }
+        }
+    }
+}

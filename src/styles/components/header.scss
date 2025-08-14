@@ -1,0 +1,36 @@
+@import '../variables.scss';
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+    .logo{
+        img{
+            @include white-logo;
+        }
+    }
+    .header-links{
+        display: flex;
+        align-items: center;
+        gap: 100px;
+        ul{
+            margin: 0;
+            font-family: $roboto;
+            font-weight: 500;
+            font-size: 1rem;
+            list-style-type: none;
+            display: flex;
+            gap: 50px;
+            li{
+                cursor: pointer;
+            }
+        }
+        button{
+            @include button;
+            background-color: $buttons;
+            color: white;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+    }
+}

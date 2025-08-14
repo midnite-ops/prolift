@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+
+$black: #00121d;
+$buttons: #D32F2F;
+$white: #FFFFFF;
+$gray: #424242;
+$roboto: 'Roboto', sans-serif;
+$montserrat: "Montserrat", sans-serif;
+
+@mixin white-logo{
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(184deg) brightness(112%) contrast(101%);
+    width: 200px;
+    height: 100px;
+}
+
+@mixin button{
+    border: none;
+    border-radius: 5px;
+    background-color: $buttons;
+    padding: 8px 30px;
+    background-color: white;
+    cursor: pointer;
+}
+
